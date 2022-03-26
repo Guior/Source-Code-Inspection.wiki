@@ -93,7 +93,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 | 1. O Cliente solicita devolução do saldo <br> restante como troco. |                                                                                                   |
 |                                                                    | 2. O Sistema verifica o saldo e devolve a <br> quantidade do saldo em notas de papel- <br> moeda. |
 |                                                                    | 3. O Sistema zera o valor do saldo.                                                               |
-|                                                                    | 3. O sistema informa o saldo atual. Caso <br> de Uso é encerrado.                                 |
+|                                                                    | 4. O sistema informa o saldo atual. Caso <br> de Uso é encerrado.                                 |
 
 # Protótipos
 ## Tela principal
